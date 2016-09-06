@@ -25,14 +25,16 @@ I searched [/r/flextweak](https://www.reddit.com/r/flextweak/) for `exchange`, d
 
 ## Time to get creative
 
-I ponied up the $4 for Flex 2 and started digging. But after searching Flex's "Tweak Cloud" for other tweaks people have created and not finding anything.
+I ponied up the $4 for Flex 2 and started digging. I searched Flex 2's "Tweak Cloud" for other tweaks people have created and not finding anything...
 
 At this point, I realized I probably have to make my own tweak.
 
-I looked at [some guides](http://www.se7ensins.com/forums/threads/how-to-make-a-tweak-on-flex-2.1391205/) on creating my own tweak in Flex.
+I looked at [some guides](http://www.se7ensins.com/forums/threads/how-to-make-a-tweak-on-flex-2.1391205/) on creating my own tweak in Flex 2.
 
 I assumed I needed to override the `systemVersion` and `buildVersion` (defined in [UIDevice](https://github.com/nst/iOS-Runtime-Headers/blob/master/Frameworks/UIKit.framework/UIDevice.h)) similar to when I edited the `SystemVersion.plist` file, but this did not work for me; I still couldn't access email, and now the app was crashing when opening email messages.
 
-Flex was not giving me enough information, just a class-dump of all the libraries used by applications, with the ability to override that functionality. But the methods for searching were *abysmal*: I had to go search through inside every Library and every Class of each library for `user`, `agent`, `version`, or anything else related to the system user agent... not knowing if this is even what I should be looking for!
+Flex 2 provides a class-dump of all the libraries used by applications with the ability to override that functionality. E.g. a class named "UserManager" has a method "getUser" that you can override to return any user you want, like "Steve Jobs".
 
-I needed to know exactly what was happening in the background of the MobileMail application. And I needed a way to search through the internal code of the iOS operating system.
+But Flex 2's methods for searching are *abysmal*: I had to go search inside every Library and every Class of each library for `user`, `agent`, `version`, or anything else related to the system user agent... not knowing if this is even what I should be looking for!
+
+I needed to know exactly what was happening in the background of the MobileMail application. Ideally, FLEX would allow me to see currently-running instances of the classes it found in the class-dump, and allow me to view the class properties and call the class methods. And I needed a way to search through the internal code of the iOS operating system. 
