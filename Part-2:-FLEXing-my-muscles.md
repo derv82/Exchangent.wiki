@@ -32,8 +32,16 @@ Looks like `iPhone8C2` means `iPhone6S+` and `1037.34` means `9.3.3`. And iOS ve
 
 So all I have to do is change the User-Agent headers in the mail app to say `1037.36` instead of `1037.34`. Seems easy enough.
 
-## FLEX was invaluable for my tweak's development
+## FLEX's `MailAppController` view
+
+FLEX loads all elements related to the currently-running application. For the `MobileMail` app, this includes `MobileMail Classes`, `MailAppController`, `MFApplicationSceneController`, etc. all the way up to `UIDevice`.
+
+What I found useful was the `MailAppController` as it provided all classes used by the Mail app *with references to the instantiated classes*. This way I can dive into the currently-running processes to view the inner-workings.
+
+So yes, this is a "class dump" similar to Flex 2, but it's better-organized, contains references to running objects, and allows you to **call** methods & view properties for any class!
+
+## Aside: FLEX will be invaluable later during my tweak's development
 
 Other features in FLEX include "System Log" which is a semi-easy way of viewing the system log. This comes in handy later when we start writing to the system log.
 
-Also, to know if my soon-to-be-written tweak works, I can simply look at the Network History and see which `User-Agent` I'm sending.
+Also, validation! I need to know if my soon-to-be-written tweak works, so now I can simply look at the Network History in FLEX and see which `User-Agent` I'm sending. Easy!
