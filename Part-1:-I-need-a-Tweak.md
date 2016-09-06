@@ -1,6 +1,14 @@
-## Brief History
+This is the story of my first jailbreak tweak. Some details have been left out.
 
-I was on iOS 9.0.2. Eventually I got locked out of my Exchange email server for not upgrading. I was able to restore access to my emails by spoofing the iOS version for my device:
+## DISCLAIMER
+
+Bypassing your company's security blocks is an easy way to get FIRED. You need to decide if your jailbreak is worth your job.
+
+## Introduction
+
+I was on iOS 9.0.2. Eventually I got locked out of my Exchange email server for not upgrading. I didn't want to lose my jailbreak.
+
+I was able to restore access to my emails by spoofing the iOS version for my device:
 
 **WARNING: DO NOT DO THIS**
 
@@ -11,7 +19,7 @@ I was on iOS 9.0.2. Eventually I got locked out of my Exchange email server for 
 
 Then the 9.3.3 jailbreak came out. So I just restored/upgraded/re-jailbroke on 9.3.3 and everything was fine for a month.
 
-Then [The Pegasus Spyware](https://blog.lookout.com/blog/2016/08/25/trident-pegasus/) was detected, and suddenly 9.3.3 was outdated, I had to upgrade to 9.3.5.
+Then [The Pegasus Spyware](https://blog.lookout.com/blog/2016/08/25/trident-pegasus/) was circulating, and suddenly 9.3.3 was outdated, so I had to upgrade to 9.3.5 or lose Exchange access again.
 
 Instead of upgrading to 9.3.5 and losing my jailbreak, I looked for tweaks that would spoof the Exchange client on my phone to "pretend" I was already on 9.3.5.
 
